@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t d">
+  <title id="t">Alexhalo, game developer</title>
+  <desc id="d">Game developer and former CTO. I build games end to end, from the Unity client to the contracts underneath. Open to gameplay programmer roles.</desc>
+  <style>
+    .sans { font-family: 'Archivo','Helvetica Neue',Helvetica,Arial,sans-serif; }
+    .mono { font-family: 'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    .eyebrow { font-size: 17px; letter-spacing: 2.6px; fill: #aab3c0; }
+    .title { font-size: 104px; font-weight: 500; letter-spacing: 3px; fill: #e8ecf1; stroke: #e8ecf1; stroke-width: 1.6px; }
+    .lede { font-size: 23px; fill: #aab3c0; }
+    .status { font-size: 17px; fill: #aab3c0; }
+    .label { font-size: 14px; letter-spacing: 2px; fill: #8994a4; }
+    .value { font-size: 21px; font-weight: 600; fill: #e8ecf1; }
+    .sub { font-size: 17px; fill: #aab3c0; }
+    .tw { animation: tw 5s ease-in-out infinite; }
+    .halo { animation: halo 2.8s ease-in-out infinite; transform-origin: 72px 383px; }
+    @keyframes tw { 0%, 100% { opacity: .15; } 50% { opacity: .8; } }
+    @keyframes halo { 0%, 100% { opacity: .9; transform: scale(1); } 50% { opacity: .25; transform: scale(1.6); } }
+    @media (prefers-reduced-motion: reduce) { .tw, .halo { animation: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="1199" height="559" rx="12" fill="#03050a" stroke="rgba(255,255,255,.1)"/>
+  <g>
+  <circle cx="1001" cy="404" r="1.4" fill="#e8ecf1" opacity="0.25" class="tw" style="animation-delay:2.8s"/>
+  <circle cx="1139" cy="488" r="0.7" fill="#e8ecf1" opacity="0.55"/>
+  <circle cx="825" cy="235" r="1.1" fill="#e8ecf1" opacity="0.35"/>
+  <circle cx="599" cy="506" r="1.1" fill="#e8ecf1" opacity="0.45"/>
+  <circle cx="622" cy="321" r="0.7" fill="#e8ecf1" opacity="0.45" class="tw" style="animation-delay:4.9s"/>
+  <circle cx="130" cy="529" r="1.4" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="1097" cy="424" r="1.4" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="92" cy="228" r="0.7" fill="#e8ecf1" opacity="0.45"/>
+  <circle cx="830" cy="423" r="1.4" fill="#e8ecf1" opacity="0.35" class="tw" style="animation-delay:4.5s"/>
+  <circle cx="477" cy="91" r="1.4" fill="#e8ecf1" opacity="0.55"/>
+  <circle cx="325" cy="309" r="0.9" fill="#e8ecf1" opacity="0.55"/>
+  <circle cx="226" cy="291" r="0.9" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="618" cy="464" r="1.1" fill="#e8ecf1" opacity="0.55" class="tw" style="animation-delay:5.1s"/>
+  <circle cx="591" cy="61" r="0.7" fill="#e8ecf1" opacity="0.35"/>
+  <circle cx="643" cy="262" r="0.9" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="355" cy="81" r="0.7" fill="#e8ecf1" opacity="0.35"/>
+  <circle cx="681" cy="148" r="0.7" fill="#e8ecf1" opacity="0.55" class="tw" style="animation-delay:3.9s"/>
+  <circle cx="814" cy="374" r="0.9" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="649" cy="81" r="1.1" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="393" cy="446" r="1.1" fill="#e8ecf1" opacity="0.45"/>
+  <circle cx="274" cy="232" r="0.7" fill="#e8ecf1" opacity="0.35" class="tw" style="animation-delay:5.6s"/>
+  <circle cx="1036" cy="290" r="0.7" fill="#e8ecf1" opacity="0.45"/>
+  <circle cx="668" cy="221" r="0.9" fill="#e8ecf1" opacity="0.35"/>
+  <circle cx="257" cy="337" r="0.7" fill="#e8ecf1" opacity="0.35"/>
+  <circle cx="1000" cy="244" r="0.9" fill="#e8ecf1" opacity="0.55" class="tw" style="animation-delay:5.6s"/>
+  <circle cx="154" cy="66" r="0.9" fill="#e8ecf1" opacity="0.55"/>
+  <circle cx="237" cy="345" r="1.1" fill="#e8ecf1" opacity="0.35"/>
+  <circle cx="62" cy="286" r="0.9" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="1135" cy="324" r="1.1" fill="#e8ecf1" opacity="0.35" class="tw" style="animation-delay:4.8s"/>
+  <circle cx="148" cy="325" r="1.1" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="292" cy="421" r="0.9" fill="#e8ecf1" opacity="0.55"/>
+  <circle cx="486" cy="296" r="1.1" fill="#e8ecf1" opacity="0.35"/>
+  <circle cx="502" cy="116" r="1.4" fill="#e8ecf1" opacity="0.55" class="tw" style="animation-delay:0.1s"/>
+  <circle cx="373" cy="214" r="1.1" fill="#e8ecf1" opacity="0.55"/>
+  <circle cx="63" cy="188" r="1.4" fill="#e8ecf1" opacity="0.35"/>
+  <circle cx="703" cy="139" r="0.7" fill="#e8ecf1" opacity="0.35"/>
+  <circle cx="818" cy="166" r="1.4" fill="#e8ecf1" opacity="0.55" class="tw" style="animation-delay:2.8s"/>
+  <circle cx="485" cy="381" r="1.1" fill="#e8ecf1" opacity="0.55"/>
+  <circle cx="428" cy="200" r="0.7" fill="#e8ecf1" opacity="0.55"/>
+  <circle cx="942" cy="393" r="1.4" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="861" cy="429" r="0.7" fill="#e8ecf1" opacity="0.25" class="tw" style="animation-delay:5.7s"/>
+  <circle cx="1013" cy="128" r="0.9" fill="#e8ecf1" opacity="0.35"/>
+  <circle cx="527" cy="110" r="1.1" fill="#e8ecf1" opacity="0.45"/>
+  <circle cx="968" cy="181" r="1.4" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="1024" cy="417" r="0.9" fill="#e8ecf1" opacity="0.55" class="tw" style="animation-delay:3.7s"/>
+  <circle cx="91" cy="381" r="1.4" fill="#e8ecf1" opacity="0.45"/>
+  <circle cx="671" cy="304" r="0.9" fill="#e8ecf1" opacity="0.55"/>
+  <circle cx="648" cy="209" r="1.4" fill="#e8ecf1" opacity="0.35"/>
+  <circle cx="341" cy="493" r="1.1" fill="#e8ecf1" opacity="0.45" class="tw" style="animation-delay:5.9s"/>
+  <circle cx="448" cy="260" r="1.1" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="1138" cy="385" r="0.7" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="408" cy="306" r="1.4" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="575" cy="147" r="1.4" fill="#e8ecf1" opacity="0.25" class="tw" style="animation-delay:3.5s"/>
+  <circle cx="67" cy="120" r="1.1" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="144" cy="380" r="1.4" fill="#e8ecf1" opacity="0.25"/>
+  <circle cx="498" cy="153" r="1.4" fill="#e8ecf1" opacity="0.35"/>
+  </g>
+  <text x="64" y="150" class="mono eyebrow">GAME DEVELOPER, CARDIFF, UK</text>
+  <text transform="translate(64 248) scale(1.22 1)" class="sans title">ALEXHALO</text>
+  <text x="64" y="304" class="sans lede">Game developer and former CTO. I build games end to end,</text>
+  <text x="64" y="337" class="sans lede">from the Unity client to the contracts underneath.</text>
+  <circle cx="72" cy="383" r="9" fill="rgba(124,196,255,.18)" class="halo"/>
+  <circle cx="72" cy="383" r="4.5" fill="#7cc4ff"/>
+  <text x="92" y="389" class="mono status">Open to gameplay programmer roles</text>
+  <line x1="64" y1="436" x2="1136" y2="436" stroke="rgba(255,255,255,.1)"/>
+  <text x="64" y="478" class="mono label">LAST ROLE</text>
+  <text x="64" y="511" class="sans value">CTO and co-founder, Grug's Lair</text>
+  <text x="64" y="538" class="sans sub">2023 to 2026</text>
+  <text x="440" y="478" class="mono label">SHIPPED</text>
+  <text x="440" y="511" class="sans value">Blob Arena</text>
+  <text x="440" y="538" class="sans sub">Live late 2025 to June 2026</text>
+  <text x="816" y="478" class="mono label">BASED IN</text>
+  <text x="816" y="511" class="sans value">Cardiff, UK</text>
+  <text x="816" y="538" class="sans sub">Can relocate with some notice</text>
+</svg>
