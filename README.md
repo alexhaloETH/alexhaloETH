@@ -26,16 +26,6 @@ I'm a **CTO** and **Game Developer** obsessed with creating experiences that pus
 
 <div align="center">
 
-## ⚔️ TECH STACK ⚔️
-
-<img src="https://skillicons.dev/icons?i=unity,unreal,cs,typescript,rust,cpp,python,react,nodejs,graphql,docker,git,blender,figma,vscode&perline=8" />
-
-</div>
-
----
-
-<div align="center">
-
 ## 💎 FEATURED PROJECTS 💎
 
 </div>
