@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=ALEX%20HALO&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=600&lines=CTO+%40+Grug's+Lair;Game+Developer+%26+Creator;Building+The+Future+of+Gaming" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=600&lines=Former+CTO+%40+Grug's+Lair;Game+Developer+%26+Creator;Building+The+Future+of+Gaming" alt="Typing SVG" />
 
 <p>
   <a href="https://www.linkedin.com/in/alessandro-bufalino-3732b5273/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn" height="32"/></a>
@@ -16,7 +16,7 @@
 
 ### 🚀 About me
 
-CTO at **Grug's Lair** and a game developer who likes building the tools around the game as much as the game itself.
+Former CTO at **Grug's Lair** and a game developer who likes building the tools around the game as much as the game itself.
 
 - 🎮 Unity multiplayer and procedural generation
 - 🔗 On-chain games with Starknet and Cairo
