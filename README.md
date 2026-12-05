@@ -7,7 +7,6 @@
 <p>
   <a href="https://www.linkedin.com/in/alessandro-bufalino-3732b5273/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn" height="32"/></a>
   <a href="https://alexhaloeth.github.io/"><img src="https://custom-icon-badges.demolab.com/badge/Portfolio-FF6B35?logo=browser&logoColor=white" alt="Portfolio" height="32"/></a>
-  <a href="https://grugslair.xyz/"><img src="https://custom-icon-badges.demolab.com/badge/Grug's_Lair-00D9FF?logo=rocket&logoColor=white" alt="Grug's Lair" height="32"/></a>
   <a href="https://discord.com/users/286210715604221963"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?logo=discord&logoColor=white" alt="Discord" height="32"/></a>
 </p>
 
